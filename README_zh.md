@@ -22,7 +22,7 @@ cargo install mcget
 或从源码构建：
 
 ```sh
-git clone https://github.com/lojia/mcget
+git clone https://github.com/EaseCation/mcget
 cd mcget
 cargo build --release
 # 二进制在 target/release/mcget

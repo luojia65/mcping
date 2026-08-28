@@ -22,7 +22,7 @@ cargo install mcget
 Or build from source:
 
 ```sh
-git clone https://github.com/lojia/mcget
+git clone https://github.com/EaseCation/mcget
 cd mcget
 cargo build --release
 # binary at target/release/mcget
